@@ -1,0 +1,32 @@
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node modules (if using any build tools)
+node_modules/
+npm-debug.log
+
+# API Keys and secrets
+.env
+.env.local
+.env.*.local
+
+# OS files
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+*.log.*
+
+# Cache
+.cache/
